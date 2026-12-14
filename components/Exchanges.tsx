@@ -1,4 +1,4 @@
-import { cexes, dexes, networks } from '../data/content'
+import { cexes, dexes, networks } from '@/data/content'
 
 function Group({ title, items }: { title: string; items: string[] }) {
   return (

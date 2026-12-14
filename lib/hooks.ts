@@ -1,3 +1,4 @@
+'use client'
 import { useEffect, useState } from 'react'
 
 /** Adds .is-visible to every .reveal element as it scrolls into view. */
@@ -20,12 +21,16 @@ export function useReveal() {
 }
 
 export function useTheme() {
-  const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'))
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark)
-    try { localStorage.setItem('theme', dark ? 'dark' : 'light') } catch { /* private mode */ }
-  }, [dark])
-  return { dark, toggle: () => setDark((d) => !d) }
+  // Server HTML can't know the theme; read what the head script set once mounted.
+  const [dark, setDark] = useState(true)
+  useEffect(() => { setDark(document.documentElement.classList.contains('dark')) }, [])
+  const toggle = () => {
+    const next = !dark
+    setDark(next)
+    document.documentElement.classList.toggle('dark', next)
+    try { localStorage.setItem('theme', next ? 'dark' : 'light') } catch { /* private mode */ }
+  }
+  return { dark, toggle }
 }
 
 /** Small random walk so the hero card feels live without any network calls. */

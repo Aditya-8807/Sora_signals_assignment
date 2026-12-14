@@ -1,4 +1,5 @@
-import { useJitter, fmtPrice } from '../hooks'
+'use client'
+import { useJitter, fmtPrice } from '@/lib/hooks'
 
 const stats = [
   ['20+', 'centralized exchanges'],

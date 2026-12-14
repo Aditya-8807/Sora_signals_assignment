@@ -1,4 +1,4 @@
-import { opportunities, netPct } from '../data/content'
+import { opportunities, netPct } from '@/data/content'
 
 export function Ticker() {
   const row = [...opportunities, ...opportunities]

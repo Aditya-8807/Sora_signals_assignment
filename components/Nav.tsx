@@ -1,5 +1,7 @@
+'use client'
 import { useState } from 'react'
 import { Logo } from './Logo'
+import { useTheme } from '@/lib/hooks'
 
 const links = [
   ['How it works', '#how'],
@@ -10,7 +12,8 @@ const links = [
   ['FAQ', '#faq'],
 ]
 
-export function Nav({ dark, onToggle }: { dark: boolean; onToggle: () => void }) {
+export function Nav() {
+  const { dark, toggle: onToggle } = useTheme()
   const [open, setOpen] = useState(false)
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-slate-50/80 backdrop-blur dark:border-white/5 dark:bg-ink-950/75">

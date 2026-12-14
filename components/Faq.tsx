@@ -1,4 +1,4 @@
-import { faqs } from '../data/content'
+import { faqs } from '@/data/content'
 
 export function Faq() {
   return (

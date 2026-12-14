@@ -1,6 +1,7 @@
+'use client'
 import { useMemo, useState } from 'react'
-import { opportunities, grossPct, netPct, routeType } from '../data/content'
-import { fmtPrice, fmtPct } from '../hooks'
+import { opportunities, grossPct, netPct, routeType } from '@/data/content'
+import { fmtPrice, fmtPct } from '@/lib/hooks'
 
 const routes = ['All', 'CEX → CEX', 'CEX → DEX', 'DEX → CEX', 'DEX → DEX'] as const
 type SortKey = 'net' | 'gross' | 'depth'

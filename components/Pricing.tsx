@@ -1,4 +1,4 @@
-import { plans } from '../data/content'
+import { plans } from '@/data/content'
 
 export function Pricing() {
   return (
