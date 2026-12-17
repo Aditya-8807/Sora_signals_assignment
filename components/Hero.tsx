@@ -2,9 +2,9 @@
 import { useJitter, fmtPrice } from '@/lib/hooks'
 
 const stats = [
-  ['20+', 'centralized exchanges'],
-  ['10+', 'DEXs and chains'],
-  ['1s', 'price refresh'],
+  ['19+', 'CEXs and DEXs'],
+  ['50', 'order book levels checked'],
+  ['12s', 'live spread recheck'],
   ['0', 'API keys needed'],
 ]
 

@@ -32,23 +32,23 @@ export const dexes = ['Uniswap', 'PancakeSwap', 'Raydium', 'Jupiter', 'Curve', '
 export const networks = ['Ethereum', 'BNB Chain', 'Solana', 'Arbitrum', 'Base', 'Polygon', 'Optimism', 'Avalanche', 'TON', 'Tron']
 
 export const steps = [
-  { n: '01', title: 'Scan every venue', body: 'Prices for the same coin are pulled from 20+ centralized exchanges and DEXs across 10+ chains, refreshed every second.' },
+  { n: '01', title: 'Scan every venue', body: 'Prices for the same coin are pulled from 19+ centralized and decentralized exchanges and rechecked every few seconds, so a gap that has closed drops off the list.' },
   { n: '02', title: 'Subtract every fee', body: 'Trading fees on both legs, the withdrawal fee and the network fee come off the spread before anything is shown to you.' },
   { n: '03', title: 'Check it can be filled', body: 'Order book depth tells you how much size the gap can actually take before slippage eats the profit.' },
-  { n: '04', title: 'Act or get alerted', body: 'Open the execution planner, or let a Telegram alert find you when a pair on your watchlist crosses your threshold.' },
+  { n: '04', title: 'Act or get alerted', body: 'Open the execution planner, or let a Telegram, email or webhook alert find you when a pair on your watchlist crosses your threshold.' },
 ]
 
 export const plans = [
-  { name: 'Starter', price: '$0', period: 'forever', blurb: 'See how arbitrage looks in practice.', features: ['Delayed opportunity feed', 'Top CEX pairs', 'Fee-aware net profit', 'Community chat'], cta: 'Start free', featured: false },
-  { name: 'Pro', price: '$29', period: 'per month', blurb: 'For traders acting on spreads every day.', features: ['Real-time CEX + DEX feed', 'Full search, filters and sorting', 'Detail page with depth and planner', 'Telegram alerts and watchlist'], cta: 'Go Pro', featured: true },
-  { name: 'Quant', price: '$79', period: 'per month', blurb: 'Wider coverage and faster alerts.', features: ['Everything in Pro', 'All exchanges and networks', 'Spread history export', 'Priority alert delivery'], cta: 'Talk to us', featured: false },
+  { name: 'Explorer', price: '$0', period: 'forever', blurb: 'See how arbitrage looks in practice.', features: ['Top 3 opportunities', '2 alerts', 'Telegram alerts', '1 watchlist'], cta: 'Start free', featured: false },
+  { name: 'Starter', price: '$29', period: 'per month', blurb: 'For traders acting on spreads every day.', features: ['Full order book depth', 'Unlimited search and filters', 'Email and Telegram alerts', '5 watchlists'], cta: 'Get Starter', featured: true },
+  { name: 'Pro', price: '$79', period: 'per month', blurb: 'For traders who automate.', features: ['Everything in Starter', 'Webhook API for alerts', 'Pair trading engine', 'Deep historical charts, unlimited alerts'], cta: 'Go Pro', featured: false },
 ]
 
 export const faqs = [
   { q: 'What exactly is crypto arbitrage?', a: 'The same coin often trades at slightly different prices on different exchanges. Buying where it is cheaper and selling where it is dearer captures that gap. SoraSignals finds those gaps for you and tells you which ones survive costs.' },
   { q: 'Why is "net profit" lower than the spread?', a: 'A raw spread ignores trading fees on both sides, the withdrawal fee to move the coin and the network (gas) fee. SoraSignals subtracts all of them, so the number you see is closer to what you would keep.' },
   { q: 'Do I need to connect my exchange accounts or API keys?', a: 'No. SoraSignals is an information tool. It never asks for API keys, never holds funds and never places trades for you.' },
-  { q: 'Which exchanges and networks are covered?', a: '20+ centralized exchanges including Binance, OKX, Bybit, KuCoin, Gate.io and MEXC, plus 10+ decentralized exchanges across 10+ blockchains.' },
-  { q: 'How do alerts work?', a: 'Add pairs to your watchlist, set a minimum net profit, and connect Telegram. You get a message when an opportunity clears your bar.' },
+  { q: 'Which exchanges and networks are covered?', a: '19+ centralized and decentralized exchanges, including Binance, OKX, Bybit, KuCoin, Gate.io and MEXC. You can also hide exchanges that are not available in your country.' },
+  { q: 'How do alerts work?', a: 'Add pairs to your watchlist, set a minimum net profit, and choose Telegram, email or a webhook. You get a message when an opportunity clears your bar.' },
   { q: 'Is any opportunity risk-free?', a: 'No. Prices can move while you transfer, withdrawals can be paused and liquidity can vanish. Depth, network status and spread history are there to help you judge that risk, not remove it.' },
 ]

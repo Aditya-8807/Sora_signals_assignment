@@ -28,8 +28,8 @@ export function Pricing() {
 
         <div className="reveal card mt-12 flex flex-col items-start justify-between gap-4 bg-gradient-to-r from-emerald-500/10 to-indigo-500/10 p-7 sm:flex-row sm:items-center">
           <div>
-            <h3 className="text-lg font-semibold">Refer a friend, earn on every plan they keep</h3>
-            <p className="mt-1 text-sm muted">Share your referral link from your dashboard. You both get rewarded when they subscribe.</p>
+            <h3 className="text-lg font-semibold">Earn 25% for life on every friend you refer</h3>
+            <p className="mt-1 text-sm muted">Share your referral link from your dashboard. They get 10% off their subscription, and you earn on every month they stay.</p>
           </div>
           <a href="#top" className="btn-ghost shrink-0">Get my referral link</a>
         </div>

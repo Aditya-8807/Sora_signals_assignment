@@ -22,9 +22,9 @@ export function Exchanges() {
           <p className="mt-4 text-xs muted">Venue list shown for illustration; the live app lists current coverage.</p>
         </div>
         <div className="space-y-8">
-          <Group title="Centralized exchanges · 20+" items={cexes} />
-          <Group title="Decentralized exchanges · 10+" items={dexes} />
-          <Group title="Supported networks · 10+" items={networks} />
+          <Group title="Centralized exchanges" items={cexes} />
+          <Group title="Decentralized exchanges" items={dexes} />
+          <Group title="Supported networks" items={networks} />
         </div>
       </div>
     </section>

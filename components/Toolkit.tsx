@@ -1,5 +1,5 @@
 const tools = [
-  { title: 'Telegram alerts', body: 'Set a minimum net profit and get pinged the moment a pair clears it, even when the app is closed.', demo: 'alert' },
+  { title: 'Alerts that find you', body: 'Set a minimum net profit and get a Telegram message, an email or a webhook call the moment a pair clears it.', demo: 'alert' },
   { title: 'Watchlist', body: 'Pin the coins and routes you actually trade so the feed opens on what matters to you.', demo: 'watch' },
   { title: 'Community chat', body: 'Compare notes with other traders on which routes are filling and which networks are congested.', demo: 'chat' },
   { title: 'Light and dark themes', body: 'A dark trading view for long sessions and a light one for daytime. Try the toggle at the top.', demo: 'theme' },
