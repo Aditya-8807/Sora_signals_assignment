@@ -10,7 +10,7 @@ export function Ticker() {
             <span key={i} className="flex items-center gap-2 whitespace-nowrap">
               <span className="font-semibold">{o.coin}</span>
               <span className="muted">{o.buy.exchange} → {o.sell.exchange}</span>
-              <span className="text-emerald-600 dark:text-emerald-400">+{netPct(o).toFixed(2)}% net</span>
+              <span className={netPct(o) >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}>{netPct(o) >= 0 ? '+' : ''}{netPct(o).toFixed(2)}% net</span>
             </span>
           ))}
         </div>
