@@ -2,7 +2,7 @@
 
 A redesigned landing page for [SoraSignals](https://sorasignals.com), a crypto arbitrage signals platform, built for the SoraSignals Full Stack Developer Intern hiring assignment.
 
-**Live:** _add your deployed link here_
+**Live:** https://aditya-8807.github.io/Sora_signals_assignment/
 
 ## The idea
 
